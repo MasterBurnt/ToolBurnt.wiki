@@ -33,4 +33,4 @@ ToolBurnt' مجموعه ای از ابزارها در یک مکان =}
 <a href="https://t.me/TheBurnt">Talagram</a>
 <br />
 <br/>
-# موفق باشید🌹🇮🇷
+#موفق باشید

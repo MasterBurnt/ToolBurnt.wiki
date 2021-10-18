@@ -28,7 +28,7 @@ ToolBurnt' مجموعه ای از ابزارها در یک مکان =}
   -PL, --ProxyList     Http,Https,Socks4&5 : پروکسی لیست در فرمت های 
   -PM, --PassMaker     پسوردلیست ساز
   -CM, --ComboMaker    کمبولیست ساز
-  -SP, --SecretPng      png پنهان نگاری تکست در عکس ها با فرمت 
+  -SP, --SecretPng     png پنهان نگاری تکست در عکس ها با فرمت 
 </pre>
 <br/>
 گزارش باگ و مشکل

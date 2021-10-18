@@ -9,6 +9,7 @@ ToolBurnt' مجموعه ای از ابزارها در یک مکان =}
 ██████╔╝╚██████╔╝██║  ██║██║ ╚████║   ██║   
 ╚═════╝  ╚═════╝ ╚═╝  ╚═╝╚═╝  ╚═══╝   ╚═╝                                                                                                                                          
 </pre>
+[![Python](https://img.shields.io/badge/language-Python%203-blue.svg)](https://www.python.org)
 ### معرفی
 
 =} جعبه ابزاری که ممکن است مفید باشد 
